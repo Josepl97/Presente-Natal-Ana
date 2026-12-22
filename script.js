@@ -184,7 +184,7 @@ function startCountdown() {
 
     showScreen("countdown-screen");
 
-    let count = 3;
+    let count = 15;
 
     countdownElement.textContent = count;
 
