@@ -1,0 +1,370 @@
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #07132b,
+        #152a50,
+        #09152d
+    );
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    padding: 35px 20px;
+    position: relative;
+    z-index: 2;
+}
+
+/* SCREENS */
+
+.screen {
+    display: none;
+    animation: fadeIn 1s ease;
+}
+
+.screen.active {
+    display: block;
+}
+
+/* HEADINGS */
+
+h1 {
+    color: #ffd700;
+    margin-bottom: 25px;
+    font-size: 2.3rem;
+}
+
+h2 {
+    margin: 20px 0;
+    font-size: 1.5rem;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+/* CHRISTMAS ICON */
+
+.christmas-icon {
+    font-size: 85px;
+    margin-bottom: 20px;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* BUTTONS */
+
+.btn {
+    background: linear-gradient(
+        45deg,
+        #ffd700,
+        #ffb700
+    );
+
+    color: #07132b;
+    border: none;
+    padding: 16px 35px;
+    border-radius: 40px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #ffd700;
+}
+
+.btn:focus-visible,
+.answer-btn:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 4px;
+}
+
+/* QUIZ */
+
+#question-number {
+    color: #ffd700;
+}
+
+.progress-bar {
+    background: rgba(255,255,255,0.2);
+    width: 100%;
+    height: 10px;
+    border-radius: 20px;
+    margin: 25px 0;
+    overflow: hidden;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    background: #ffd700;
+    transition: width 0.5s;
+}
+
+#question-text {
+    margin: 30px 0;
+}
+
+#answers-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.answer-btn {
+    background: rgba(255,255,255,0.1);
+    border: 2px solid rgba(255,255,255,0.3);
+    padding: 18px;
+    color: white;
+    font-size: 1rem;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.answer-btn:hover {
+    background: #ffd700;
+    color: #07132b;
+    transform: scale(1.03);
+}
+
+.answer-btn:disabled {
+    cursor: default;
+}
+
+.answer-btn.correct {
+    background: #2ecc71;
+    color: #07132b;
+}
+
+.answer-btn.wrong {
+    background: #e74c3c;
+}
+
+#feedback {
+    min-height: 30px;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+/* COUNTDOWN */
+
+#countdown {
+    font-size: 130px;
+    font-weight: bold;
+    color: #ffd700;
+    margin-top: 50px;
+    animation: pulse 1s infinite;
+}
+
+/* SURPRISE */
+
+.gift-animation {
+    font-size: 100px;
+    animation: bounce 1.5s infinite;
+}
+
+.surprise-title {
+    font-size: 3rem;
+    color: #ffd700;
+    animation: pulse 2s infinite;
+}
+
+.artist-name {
+    font-size: 4.5rem;
+    color: #ffd700;
+    text-shadow: 0 0 25px #ffd700;
+}
+
+/* TICKET */
+
+.ticket {
+    background: linear-gradient(
+        135deg,
+        #fff5d6,
+        #ffffff
+    );
+
+    color: #07132b;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 30px auto;
+    box-shadow: 0 0 35px rgba(255,215,0,0.5);
+    transform: rotate(-2deg);
+    animation: ticketAppear 1s ease;
+}
+
+.ticket-header {
+    background: #d4af37;
+    padding: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.ticket-body {
+    padding: 35px 20px;
+}
+
+.ticket-body h1 {
+    color: #07132b;
+    font-size: 3.5rem;
+}
+
+.ticket-body h2 {
+    color: #b8860b;
+}
+
+.ticket-divider {
+    border-top: 3px dashed #d4af37;
+    margin: 25px 0;
+}
+
+.ticket-body p {
+    font-weight: bold;
+}
+
+/* LOVE MESSAGE */
+
+.love-message {
+    margin-top: 40px;
+}
+
+.love-message h2 {
+    color: #ffd700;
+    font-size: 2rem;
+}
+
+/* SNOW */
+
+#snow-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.snowflake {
+    position: absolute;
+    top: -20px;
+    color: white;
+    animation: snowfall linear infinite;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes ticketAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.5) rotate(-10deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(-2deg);
+    }
+}
+
+@keyframes snowfall {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    .artist-name {
+        font-size: 3rem;
+    }
+
+    .surprise-title {
+        font-size: 2.2rem;
+    }
+
+    .ticket-body h1 {
+        font-size: 2.7rem;
+    }
+
+    #countdown {
+        font-size: 90px;
+    }
+}

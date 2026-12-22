@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presente de Natal da Ana - 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="snow-container"></div>
+
+    <main class="container">
+
+        <!-- WELCOME SCREEN -->
+        <section id="welcome-screen" class="screen active">
+            <div class="christmas-icon">🎄</div>
+
+            <h1>Feliz Natal Anita!</h1>
+
+            <p>
+                Mais uma vez, este Natal não vais ter um presente tradicional...
+                Não há embrulhos, nem prendinhas debaixo da árvore...
+            </p>
+
+            <p>
+                Semelhante ao ano passado, será que descobres o que é este ano?
+            </p>
+
+            <h2>O que será? 🎁</h2>
+
+            <button id="start-btn" class="btn">
+                Clica aqui para começares!
+            </button>
+        </section>
+
+        <!-- QUIZ SCREEN -->
+        <section id="quiz-screen" class="screen">
+
+            <h1>Qual é o presente deste ano? 🎄</h1>
+
+            <p id="question-number"></p>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <h2 id="question-text"></h2>
+
+            <div id="answers-container"></div>
+
+            <p id="feedback" aria-live="polite"></p>
+
+        </section>
+
+        <!-- COUNTDOWN SCREEN -->
+        <section id="countdown-screen" class="screen">
+
+            <h1>You've Completed the Challenge! ❤️</h1>
+
+            <p>Your Christmas present is almost here...</p>
+
+            <div id="countdown">3</div>
+
+        </section>
+
+        <!-- SURPRISE SCREEN -->
+        <section id="surprise-screen" class="screen">
+
+            <div class="gift-animation">🎁</div>
+
+            <h1 class="surprise-title">Sim, 3! Para o ano tens mais um concerto! 🎉</h1>
+
+            <button id="gift-btn" class="btn">
+                🎟️ Clica aqui para teres o teu bilhete.
+            </button>
+
+        </section>
+
+        <!-- TICKET SCREEN -->
+        <section id="ticket-screen" class="screen">
+
+            <h1>Fishing alert! Não devias clicar em links assim... Todo o seu dinheiro está em risco!</h1>
+            <h1>Brincadeira...</h1>
+
+            <div class="ticket">
+
+                <div class="ticket-header">
+                    🎤 LIVE CONCERT 🎤
+                </div>
+
+                <div class="ticket-body">
+
+                    <h1>NE-YO</h1>
+                    <h1>Meghan Trainor</h1>
+
+                    <h2>MEO MARÉS VIVAS
+
+                    <div class="ticket-divider"></div>
+
+                    <p>🎟️ Dois bilhetes!</p>
+                    <p>17/07/2027</p>
+
+                </div>
+
+            </div>
+
+            <button id="restart-btn" class="btn">
+                Queres repetir o quiz?
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
